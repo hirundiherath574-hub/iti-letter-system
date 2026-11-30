@@ -1,0 +1,7 @@
+Options -Indexes
+<FilesMatch "\.(sql|txt|md|log|ini|inc)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(config|db|auth)\.php$">
+  Require all denied
+</FilesMatch>

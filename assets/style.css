@@ -1,0 +1,102 @@
+/* Sinhala font: uses Iskoola Pota / Noto Sans Sinhala installed on the computer.
+   Optional: put NotoSansSinhala-Regular.ttf in assets/fonts/ so printing also works on computers without a Sinhala font. */
+@font-face{font-family:'SinhalaFont';src:local('Iskoola Pota'),local('Noto Sans Sinhala'),url('fonts/NotoSansSinhala-Regular.ttf') format('truetype')}
+*{box-sizing:border-box}
+:root{--g:#14532d;--g2:#166534;--gl:#ecfdf5;--line:#e5e7eb;--mut:#6b7280}
+body{font-family:"Segoe UI","Nirmala UI","Iskoola Pota","SinhalaFont",Arial,sans-serif;margin:0;background:#f3f5f7;color:#1f2937;font-size:15px}
+body.plain{background:linear-gradient(135deg,#14532d 0%,#166534 45%,#0f766e 100%);min-height:100vh}
+nav{background:var(--g);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:700;font-size:18px;margin-right:18px;padding:14px 0}
+nav a{color:#d1fae5;text-decoration:none;padding:15px 12px;border-bottom:3px solid transparent;font-size:14px}
+nav a:hover{color:#fff}nav a.on{color:#fff;border-bottom-color:#86efac}
+nav small{opacity:.7}.sp{flex:1}
+.linkbtn{background:none;border:0;color:#d1fae5;cursor:pointer;padding:15px 12px;font:inherit;font-size:14px}.linkbtn:hover{color:#fff}
+main{max-width:1100px;margin:22px auto;padding:0 16px}
+h1{font-size:26px;margin:6px 0 16px}h3{margin:0 0 12px;font-size:17px}h3 small{font-weight:400;color:var(--mut)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.card.flush{padding:0;overflow:hidden}.card.flush h3.pad{padding:16px 18px 0}.card.narrow{max-width:480px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--gl);color:var(--g);font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+tr:last-child td{border-bottom:0}tbody tr:hover td,tr:hover>td{background:#fafdfb}
+td.muted,.muted{color:var(--mut);font-size:14px}td.empty{text-align:center;color:var(--mut);padding:26px}
+td.acts{white-space:nowrap}
+input,select,textarea{width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid #86efac;border-color:var(--g2)}
+input[type=checkbox]{width:auto;accent-color:var(--g)}input[type=file]{border:0;padding:6px 0;width:auto}
+label{display:block;margin:8px 0;font-size:13px;font-weight:600;color:#374151}
+label.chk{font-weight:400;font-size:14px;margin-top:12px}
+.inline{display:inline}.inline input,.inline select{width:auto}
+button,.btnlink{padding:8px 16px;border:1px solid #cbd5e1;background:#fff;border-radius:7px;cursor:pointer;font:inherit;font-size:14px;color:#1f2937;text-decoration:none;display:inline-block}
+button:hover,.btnlink:hover{background:#f3f4f6}
+button.primary{background:var(--g);border-color:var(--g);color:#fff;font-weight:600}button.primary:hover{background:var(--g2)}
+button.big{padding:13px 26px;font-size:16px;margin-bottom:30px}button.wide{width:100%;padding:11px;margin-top:10px}
+button.sm,.btnlink{padding:5px 11px;font-size:13px}button.danger{color:#b91c1c;border-color:#fecaca}button.danger:hover{background:#fef2f2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:4px 14px}
+.hint{color:var(--mut);font-size:13px}.ok,.err,.warn{padding:10px 14px;border-radius:8px;margin:12px 0;font-size:14px}
+.ok{background:#dcfce7;color:#166534}.err{background:#fee2e2;color:#991b1b}.warn{background:#fef9c3;color:#854d0e}
+code{background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;background:#e5e7eb;color:#374151}
+.b-green{background:#dcfce7;color:#166534}.b-red{background:#fee2e2;color:#991b1b}.b-blue{background:#dbeafe;color:#1e40af}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:6px}
+.stat{background:#fff;border:1px solid var(--line);border-left:4px solid var(--g);border-radius:10px;padding:14px 18px}
+.stat b{display:block;font-size:28px;color:var(--g)}.stat span{color:var(--mut);font-size:13px}
+.step{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:var(--g);color:#fff;font-size:13px;margin-right:6px}
+.step.light{background:#fff;color:var(--g)}
+.searchbar{display:flex;gap:8px;margin-bottom:6px;align-items:center}.searchbar input{max-width:340px}
+.auth-box{display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px}
+.auth-card{background:#fff;border-radius:14px;padding:30px;width:100%;max-width:400px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.auth-card h1{font-size:23px;margin:0 0 4px}.logo-row{display:flex;gap:14px;align-items:center;margin-bottom:14px}.logo-row img{height:54px}
+/* Sinhala / Tamil text: correct fonts + proper shaping (repaya, yansaya etc.) */
+:lang(si){font-family:"Iskoola Pota","SinhalaFont","Noto Sans Sinhala","Nirmala UI",sans-serif;font-variant-ligatures:common-ligatures;text-rendering:optimizeLegibility}
+:lang(ta){font-family:"Latha","Nirmala UI","Noto Sans Tamil",sans-serif}
+/* ===== letters (A4 = 210 x 297 mm, matches the Word letter format) ===== */
+.printpage{background:#e5e7eb}
+.bar{padding:10px 20px;background:#fff;position:sticky;top:0;display:flex;gap:14px;align-items:center;z-index:5}
+.lt-sheet{position:relative;width:210mm;height:296.5mm;margin:16px auto;background:#fff;color:#000;overflow:hidden;
+  box-shadow:0 2px 14px rgba(0,0,0,.25);-webkit-print-color-adjust:exact;print-color-adjust:exact;box-sizing:border-box}
+.lt-sheet img{display:block;border:0}
+.lt-hdr{position:absolute;left:0;top:0;width:210mm;height:auto}
+.lt-ftr{position:absolute;left:0;bottom:0;width:210mm;height:auto}
+/* Sinhala heading drawn as real text over the (scrambled) heading in header.png. If it is not exactly aligned, change left/top/width/height. */
+.lt-title{position:absolute;left:141pt;top:36pt;width:309pt;height:26pt;background:#fff;display:flex;align-items:center;justify-content:center;z-index:1}
+.lt-title span{font:bold 22pt/1 "Iskoola Pota","SinhalaFont","Noto Sans Sinhala","Nirmala UI",sans-serif;white-space:nowrap;color:#000}
+.lt-ref,.lt-date{position:absolute;top:203.1pt;font:8pt/9.76pt Calibri,Carlito,"Segoe UI",Arial,sans-serif;white-space:nowrap;color:#000}
+.lt-ref{left:124.9pt}
+.lt-date{left:492.4pt}
+/* Times New Roman for English; Sinhala/Tamil in the letter fall back to a proper Sinhala font.
+   --lh (line height) and --fs (font size) are the normal Word values. When a letter is long, print.php shrinks them
+   a little (down to --lh 14.5pt / --fs 10pt) so the signature block always stays above the footer. */
+.lt-body{--lh:20.7pt;--fs:12pt;position:absolute;left:72pt;right:72.3pt;top:235pt;
+  font:var(--fs)/var(--lh) "Times New Roman","Liberation Serif",Times,"Iskoola Pota","SinhalaFont","Nirmala UI","Noto Sans Sinhala","Latha",serif;text-align:justify;color:#000;text-rendering:optimizeLegibility}
+.lt-body .ln{text-align:left;min-height:var(--lh)}
+.lt-body .gap{height:var(--lh)}
+.lt-body .thr{text-decoration:underline;display:inline-block}
+.lt-sub{display:flex;margin-bottom:var(--lh)}
+.lt-sub .lab{flex:none;width:36pt;font-weight:bold;text-align:left}
+.lt-sub .txt{font-weight:bold;text-decoration:underline}
+.lt-content p{margin:0 0 var(--lh)}
+.lt-content .li{display:flex}
+.lt-content .li .n{flex:none;width:36pt;text-align:left}
+.lt-content sup,.lt-body sup{font-size:60%;line-height:0;vertical-align:super}
+/* gap above the signer's name = 3 lines (62.1pt normally, never less than about 43pt) so the signature image fits in it */
+.lt-sign{margin-top:calc(var(--lh) * 3);text-align:left}
+/* header address block: three rows (Sinhala / Tamil / English), each aligned with its label */
+.lt-addr{position:absolute;left:29pt;top:113pt;font:8.5pt/13pt Calibri,"Iskoola Pota","SinhalaFont","Latha","Nirmala UI","Noto Sans Sinhala","Noto Sans Tamil",Carlito,sans-serif;color:#000;white-space:nowrap}
+.lt-addr .rw{display:flex;align-items:center;height:13pt}
+.lt-addr .lb{flex:none;width:38pt}
+.lt-addr .tx{margin-left:11pt}
+.lt-addr .tx.en{font-weight:bold;font-size:7.6pt}
+.lt-addr .br{position:absolute;left:38.5pt;top:0;width:7pt;height:39pt;overflow:visible}
+/* Tamil line was too big and overlapped "Telephone Office"; Sinhala (Iskoola Pota) is small, so size each separately. Adjust the pt values if needed. */
+.lt-addr [lang="ta"]{font-family:"Nirmala UI","Latha","Noto Sans Tamil",sans-serif;font-size:7.4pt}
+.lt-addr [lang="si"]{font-size:9pt}
+@media print{
+  @page{size:210mm 297mm;margin:0}
+  html,body{margin:0}
+  body,.printpage{background:#fff}
+  .noprint{display:none!important}
+  .lt-sheet{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+  .lt-sheet:last-of-type{break-after:auto;page-break-after:auto}
+}
